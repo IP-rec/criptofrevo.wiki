@@ -1,1 +1,1 @@
-Welcome to the criptofrevo wiki!
+A CriptoFrevo é um evento gratuito, aberto e colaborativo para pensar e experimentar a relação entre tecnologia e cultura, aproximando debates de direitos digitais às expressões culturais populares que vibram em Pernambuco. 
